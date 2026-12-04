@@ -1,0 +1,79 @@
+--- !<MUTATOR>
+contentType: "MUTATOR"
+firstIndex: "2026-12-10 14:41"
+game: "Unreal Tournament 2004"
+name: "UC2 Weapons"
+author: "k's Grenade Launcher"
+description: "Replaces standard UT2004 weapons and ammunition with weapons from Unreal\
+  \ Championship 2."
+releaseDate: "2026-11"
+attachments: []
+originalFilename: "UC2Weapons.2.1.zip"
+hash: "cd113df1fb1846d088fd53a9aca69c551b48bb75"
+fileSize: 32357326
+files:
+- name: "UC2WeaponsAnims.ukx"
+  fileSize: 5466314
+  hash: "7c19e64eea093a337d57c4ccdf02d3e2c1717c1a"
+- name: "UC2WeaponsSnd.uax"
+  fileSize: 8007740
+  hash: "3eb31de304eda958dc829f769721ec6adb2822e0"
+- name: "UC2WeaponsSM.usx"
+  fileSize: 1030843
+  hash: "e4b7e88dc55df44ef9ea54283893aa4ba4a19d1d"
+- name: "UC2Weapons.u"
+  fileSize: 577332
+  hash: "b256ebaa0a2343666981d6cecad927f5d3be3e3c"
+- name: "UC2WeaponsTex.utx"
+  fileSize: 53627245
+  hash: "41ac7b96757bb629c0facc26b56b558593204720"
+otherFiles: 2
+dependencies:
+  UC2WeaponsAnims.ukx:
+  - status: "OK"
+    name: "UC2Weapons"
+  - status: "OK"
+    name: "UC2WeaponsTex"
+  UC2Weapons.u:
+  - status: "OK"
+    name: "UC2WeaponsTex"
+  - status: "OK"
+    name: "UC2WeaponsSnd"
+  - status: "OK"
+    name: "UC2WeaponsSM"
+  UC2WeaponsSM.usx:
+  - status: "OK"
+    name: "UC2WeaponsTex"
+downloads:
+- url: "https://unreal-archive-files-eu.s3.de.io.cloud.ovh.net/Unreal%20Tournament%202004/Mutators/U/c/d/113df1/UC2Weapons.2.1.zip"
+  direct: true
+  state: "OK"
+links: {}
+problemLinks: {}
+repack: false
+deleted: false
+mutators:
+- name: "UC2 Weapons"
+  description: "Replaces standard UT2004 weapons and ammunition with weapons from\
+    \ Unreal Championship 2."
+weapons:
+- name: "Bio-Rifle"
+  description: "Scion Canister Gun (Bio Rifle) ported from Unreal Championship 2."
+- name: "Flak Cannon"
+  description: "Trident Defensive Technologies Series 7 Flechette Cannon ported from\
+    \ Unreal Championship 2."
+- name: "Grenade Launcher"
+  description: "Scion Canister Gun (Grenade Launcher) ported from Unreal Championship\
+    \ 2."
+- name: "Rocket Launcher"
+  description: "Rocket launcher ported from Unreal Championship 2. Primary: single\
+    \ rocket. Alternate: hold to load up to 3 rockets, release to fire them in a flock."
+- name: "Shock Rifle"
+  description: "Shock Rifle ported from Unreal Championship 2."
+- name: "Sniper Rifle"
+  description: "Particle Sniper Rifle ported from Unreal Championship 2."
+- name: "Stinger"
+  description: "Liandri automated Gatling cannon ported from Unreal Championship 2."
+vehicles: []
+hasConfigMenu: false
+hasKeybinds: false
