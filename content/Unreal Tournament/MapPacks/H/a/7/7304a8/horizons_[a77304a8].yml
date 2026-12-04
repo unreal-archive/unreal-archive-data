@@ -1,0 +1,76 @@
+--- !<MAP_PACK>
+contentType: "MAP_PACK"
+firstIndex: "2026-12-14 04:53"
+game: "Unreal Tournament"
+name: "Horizons"
+author: "Harold Ensle"
+description: "None"
+releaseDate: "2023-05"
+attachments:
+- type: "IMAGE"
+  name: "horizons_shot_a77304a8_2.png"
+  url: "https://unreal-archive-img.s3.sgp.io.cloud.ovh.net/Unreal%20Tournament/MapPacks/H/a/7/7304a8/horizons_shot_a77304a8_2.png"
+- type: "IMAGE"
+  name: "horizons_shot_a77304a8_1.png"
+  url: "https://unreal-archive-img.s3.sgp.io.cloud.ovh.net/Unreal%20Tournament/MapPacks/H/a/7/7304a8/horizons_shot_a77304a8_1.png"
+originalFilename: "Horizons.zip"
+hash: "a77304a83df8af3dadeaec2df97ecce09176f13a"
+fileSize: 11233710
+files:
+- name: "CTF-Horizons][2.unr"
+  fileSize: 14401186
+  hash: "634ad1c3fd8a75cabcf31a4ef27b3c3c11df5682"
+- name: "CTF-Horizons][2s.unr"
+  fileSize: 12717846
+  hash: "3cb4bb52c701267a0af68a4e5e623e6cababa6dd"
+- name: "Dusk.umx"
+  fileSize: 589723
+  hash: "6e29f13da19add182244286e5d02f7c6fd13eb31"
+- name: "ParticleSystem_40.u"
+  fileSize: 20553
+  hash: "a139647e01d129a1c66d129750065494d7e34291"
+- name: "RangePack_1.u"
+  fileSize: 2681120
+  hash: "a9a9edaa7bfcdb01fcb94cb02b6f22fa0a4f3854"
+- name: "chaossounds2.uax"
+  fileSize: 3183219
+  hash: "7582a5906c9e595b6c27a6acb2f4c5cae299c650"
+otherFiles: 1
+dependencies:
+  ParticleSystem_40.u:
+  - status: "MISSING"
+    name: "Particle_40"
+  CTF-Horizons][2s.unr:
+  - status: "OK"
+    name: "dusk"
+  - status: "OK"
+    name: "chaossounds2"
+  - status: "OK"
+    name: "RangePack_1"
+  CTF-Horizons][2.unr:
+  - status: "OK"
+    name: "dusk"
+  - status: "OK"
+    name: "chaossounds2"
+  - status: "OK"
+    name: "RangePack_1"
+downloads:
+- url: "https://unreal-archive-files-eu.s3.de.io.cloud.ovh.net/Unreal%20Tournament/MapPacks/H/a/7/7304a8/Horizons.zip"
+  direct: true
+  state: "OK"
+links: {}
+problemLinks: {}
+repack: false
+deleted: false
+maps:
+- name: "CTF-Horizons][2"
+  title: "Horizons"
+  author: "Harold Ensle"
+- name: "CTF-Horizons][2s"
+  title: "Horizons"
+  author: "Harold Ensle"
+gametype: "Capture The Flag"
+themes:
+  Natural: 0.7
+  Egyptian: 0.1
+  Ancient: 0.2
