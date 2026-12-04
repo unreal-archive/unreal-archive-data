@@ -1,0 +1,46 @@
+--- !<MAP>
+contentType: "MAP"
+firstIndex: "2026-12-04 09:43"
+game: "Unreal Tournament"
+name: "DM-Hell"
+author: "Jeff Martin jm@islandalien.com"
+description: "How many different kinds of olives does a dude need?"
+releaseDate: "2023-03"
+attachments:
+- type: "IMAGE"
+  name: "dm-hell_shot_c0abe814_1.png"
+  url: "https://unreal-archive-img.s3.sgp.io.cloud.ovh.net/Unreal%20Tournament/Maps/DeathMatch/H/c/0/abe814/dm-hell_shot_c0abe814_1.png"
+originalFilename: "DM-Hell-2023.zip"
+hash: "c0abe81453611f91faaa0cdf4ec4ceddd2ad1561"
+fileSize: 344374
+files:
+- name: "DM-Hell.unr"
+  fileSize: 1105703
+  hash: "9a3da0f070c0b27d3fd3a8518ab31661416be9cc"
+- name: "FeMaleTwoBotNPC.u"
+  fileSize: 1057
+  hash: "2f4224a876b75db9bcd4d3fc2b4b4ccf1c1c8827"
+- name: "Flight.u"
+  fileSize: 6208
+  hash: "4a5f0bcdbfbd2a1933269a0fecb9edbfae2ca725"
+otherFiles: 1
+dependencies:
+  DM-Hell.unr:
+  - status: "MISSING"
+    name: "FeMaleOneBotNPC"
+  - status: "OK"
+    name: "Flight"
+downloads:
+- url: "https://unreal-archive-files-eu.s3.de.io.cloud.ovh.net/Unreal%20Tournament/Maps/DeathMatch/H/c/0/abe814/DM-Hell-2023.zip"
+  direct: true
+  state: "OK"
+links: {}
+problemLinks: {}
+repack: false
+deleted: false
+gametype: "DeathMatch"
+title: "Hell"
+playerCount: "Unknown"
+themes:
+  City: 1.0
+bots: true
