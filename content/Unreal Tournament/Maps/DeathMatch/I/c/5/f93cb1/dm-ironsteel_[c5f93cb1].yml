@@ -1,0 +1,49 @@
+--- !<MAP>
+contentType: "MAP"
+firstIndex: "2026-12-15 04:00"
+game: "Unreal Tournament"
+name: "DM-Ironsteel"
+author: "Koolflux"
+description: "None"
+releaseDate: "2026-12"
+attachments:
+- type: "IMAGE"
+  name: "dm-ironsteel_shot_c5f93cb1_1.png"
+  url: "https://unreal-archive-img.s3.sgp.io.cloud.ovh.net/Unreal%20Tournament/Maps/DeathMatch/I/c/5/f93cb1/dm-ironsteel_shot_c5f93cb1_1.png"
+originalFilename: "DM-Ironsteel.zip"
+hash: "c5f93cb1d095bace302d3265648e8b09bff7caae"
+fileSize: 7556475
+files:
+- name: "DM-Ironsteel.unr"
+  fileSize: 6139459
+  hash: "57dfc2b28af0367b58594ccd950276704c32a9ac"
+- name: "CSMCXExtras.u"
+  fileSize: 2340402
+  hash: "c57ebc6e412c586b304c078be9e93e5e790ef11c"
+- name: "SGTech1.utx"
+  fileSize: 7953567
+  hash: "ec01e4c9011a8cb2d08ebd12d255373f83d98fc1"
+otherFiles: 0
+dependencies:
+  DM-Ironsteel.unr:
+  - status: "OK"
+    name: "CSMCXExtras"
+  - status: "OK"
+    name: "SGTech1"
+downloads:
+- url: "https://unreal-archive-files-eu.s3.de.io.cloud.ovh.net/Unreal%20Tournament/Maps/DeathMatch/I/c/5/f93cb1/DM-Ironsteel.zip"
+  direct: true
+  state: "OK"
+links: {}
+problemLinks: {}
+repack: false
+deleted: false
+gametype: "DeathMatch"
+title: "Ironsteel Storage"
+playerCount: "8 to 12"
+themes:
+  Tech: 0.6
+  City: 0.1
+  Industrial: 0.1
+  Skaarj Tech: 0.1
+bots: true
