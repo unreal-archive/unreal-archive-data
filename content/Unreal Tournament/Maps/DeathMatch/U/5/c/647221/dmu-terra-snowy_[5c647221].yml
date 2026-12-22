@@ -1,0 +1,53 @@
+--- !<MAP>
+contentType: "MAP"
+firstIndex: "2026-12-22 02:13"
+game: "Unreal Tournament"
+name: "DMU-Terra-Snowy"
+author: "Nivlek and Jaypeezy"
+description: "None"
+releaseDate: "2026-12"
+attachments:
+- type: "IMAGE"
+  name: "dmu-terra-snowy_shot_5c647221_1.png"
+  url: "https://unreal-archive-img.s3.sgp.io.cloud.ovh.net/Unreal%20Tournament/Maps/DeathMatch/U/5/c/647221/dmu-terra-snowy_shot_5c647221_1.png"
+originalFilename: "DMU-Terra-Snowy.zip"
+hash: "5c6472215d835d2c9538a3e44542e7f38c26e45b"
+fileSize: 1701349
+files:
+- name: "DMU-Terra-Snowy.unr"
+  fileSize: 5642222
+  hash: "2fb57fe565ea62b14055998532252f0f84f6c8ec"
+- name: "FootstepChanger.u"
+  fileSize: 6359
+  hash: "94b3bc05df4fed4f1dc7d9fbcd88bb149b78198a"
+- name: "Tree_PACK1.u"
+  fileSize: 1547509
+  hash: "65f7c97c3e53e7e4cbd9560d5194d283314d52ab"
+- name: "uelite.u"
+  fileSize: 36501
+  hash: "b50666f0013009d46b42430f6219cd8d1cbb3923"
+otherFiles: 1
+dependencies:
+  DMU-Terra-Snowy.unr:
+  - status: "OK"
+    name: "FootstepChanger"
+  - status: "OK"
+    name: "uelite"
+  - status: "OK"
+    name: "Tree_PACK1"
+downloads:
+- url: "https://unreal-archive-files-eu.s3.de.io.cloud.ovh.net/Unreal%20Tournament/Maps/DeathMatch/U/5/c/647221/DMU-Terra-Snowy.zip"
+  direct: true
+  state: "OK"
+links: {}
+problemLinks: {}
+repack: false
+deleted: false
+gametype: "DeathMatch"
+title: "Terra (Snowy)"
+playerCount: "3-12"
+themes:
+  Natural: 0.1
+  Tech: 0.6
+  Skaarj Tech: 0.3
+bots: true
