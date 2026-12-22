@@ -1,0 +1,56 @@
+--- !<MAP>
+contentType: "MAP"
+firstIndex: "2026-12-22 02:11"
+game: "Unreal"
+name: "DMTerraSnowy"
+author: "Nivlek and Jaypeezy"
+description: "None"
+releaseDate: "2026-12"
+attachments:
+- type: "IMAGE"
+  name: "dmterrasnowy_shot_3baaa4e3_1.png"
+  url: "https://unreal-archive-img.s3.sgp.io.cloud.ovh.net/Unreal%20Tournament/Maps/DeathMatch/T/3/b/aaa4e3/dmterrasnowy_shot_3baaa4e3_1.png"
+originalFilename: "DMTerraSnowy.zip"
+hash: "3baaa4e3863b80e798044ec700157368c38f57f2"
+fileSize: 13317801
+files:
+- name: "DMTerraSnowy.unr"
+  fileSize: 2610079
+  hash: "489962efd665d7f969b3e5308030ad4e9a30260f"
+- name: "Botmca9.umx"
+  fileSize: 1208303
+  hash: "0d7486f2c6621696bc19773b7c8728dc5f0afdf5"
+- name: "Tree_PACK1.u"
+  fileSize: 1547509
+  hash: "65f7c97c3e53e7e4cbd9560d5194d283314d52ab"
+- name: "UTcrypt.utx"
+  fileSize: 2104575
+  hash: "4bd9fd2dca360ac6abe82f52f4c6e2771f207622"
+- name: "UTtech1.utx"
+  fileSize: 11206345
+  hash: "0a2cc068a89391b7cde94729d2a30abd80c2274e"
+otherFiles: 1
+dependencies:
+  DMTerraSnowy.unr:
+  - status: "MISSING"
+    name: "UPak"
+  - status: "MISSING"
+    name: "Emitter"
+  - status: "OK"
+    name: "Tree_PACK1"
+downloads:
+- url: "https://unreal-archive-files-eu.s3.de.io.cloud.ovh.net/Unreal%20Tournament/Maps/DeathMatch/T/3/b/aaa4e3/DMTerraSnowy.zip"
+  direct: true
+  state: "OK"
+links: {}
+problemLinks: {}
+repack: false
+deleted: false
+gametype: "DeathMatch"
+title: "Terra (Snowy)"
+playerCount: "3-12"
+themes:
+  Natural: 0.1
+  Tech: 0.6
+  Skaarj Tech: 0.3
+bots: true
