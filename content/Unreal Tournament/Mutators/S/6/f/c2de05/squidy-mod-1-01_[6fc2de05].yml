@@ -1,0 +1,41 @@
+--- !<MUTATOR>
+contentType: "MUTATOR"
+firstIndex: "2027-01-02 01:59"
+game: "Unreal Tournament"
+name: "Squidy Mod 1 01"
+author: "Unknown"
+description: "None"
+releaseDate: "2026-05"
+attachments: []
+originalFilename: "Squidy_mod_1.01.rar"
+hash: "6fc2de05787052853ad7c51c1ad8adf60cc1683d"
+fileSize: 1319878
+files:
+- name: "OldWeaponP.u"
+  fileSize: 1650870
+  hash: "117258ecd7e31efb51c5779f52355c46ea7e2c5c"
+- name: "mSquidyMod.u"
+  fileSize: 558491
+  hash: "6bc72fda51a7e841028e5ad9d1855ead8ec404a5"
+otherFiles: 2
+dependencies:
+  mSquidyMod.u:
+  - status: "OK"
+    name: "OldWeaponP"
+downloads:
+- url: "https://unreal-archive-files-eu.s3.de.io.cloud.ovh.net/Unreal%20Tournament/Mutators/S/6/f/c2de05/Squidy_mod_1.01.rar"
+  direct: true
+  state: "OK"
+links: {}
+problemLinks: {}
+repack: false
+deleted: false
+mutators:
+- name: "Oldweapon Plus"
+  description: " Uses old weapon effects and sounds"
+- name: "Squidy Launcher"
+  description: " replaces 8ball, Also Ultimate Dispersion Pistol"
+weapons: []
+vehicles: []
+hasConfigMenu: false
+hasKeybinds: false
