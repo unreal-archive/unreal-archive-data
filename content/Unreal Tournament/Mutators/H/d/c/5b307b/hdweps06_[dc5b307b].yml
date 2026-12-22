@@ -1,0 +1,43 @@
+--- !<MUTATOR>
+contentType: "MUTATOR"
+firstIndex: "2026-12-24 19:11"
+game: "Unreal Tournament"
+name: "HDWeps06"
+author: "Shivaxi"
+description: "None"
+releaseDate: "2013-05"
+attachments: []
+originalFilename: "HDWeps06.zip"
+hash: "dc5b307ba3a59b7b749bfbaa2c739e85d3f14690"
+fileSize: 2500158
+files:
+- name: "HDWeps.u"
+  fileSize: 373010
+  hash: "a293762a74f91bfa54c775773751dd083d9e9127"
+- name: "UnrealWepsHDTex.utx"
+  fileSize: 7070913
+  hash: "0a2c6f3ec5aa2a8903af891bda4e6543bab9ca08"
+otherFiles: 2
+dependencies:
+  HDWeps.u:
+  - status: "MISSING"
+    name: "Emitter"
+  - status: "OK"
+    name: "UnrealWepsHDTex"
+downloads:
+- url: "https://unreal-archive-files-eu.s3.de.io.cloud.ovh.net/Unreal%20Tournament/Mutators/H/d/c/5b307b/HDWeps06.zip"
+  direct: true
+  state: "OK"
+links: {}
+problemLinks: {}
+repack: false
+deleted: false
+mutators:
+- name: "HD Weapons"
+  description: ""
+- name: "HD 227i Weapons"
+  description: ""
+weapons: []
+vehicles: []
+hasConfigMenu: false
+hasKeybinds: false
