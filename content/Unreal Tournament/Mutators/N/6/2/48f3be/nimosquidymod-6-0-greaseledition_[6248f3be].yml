@@ -1,0 +1,43 @@
+--- !<MUTATOR>
+contentType: "MUTATOR"
+firstIndex: "2027-01-02 02:01"
+game: "Unreal Tournament"
+name: "NimoSquidyMod 6 0 GreaselEdition"
+author: "Unknown"
+description: "None"
+releaseDate: "2026-06"
+attachments: []
+originalFilename: "NimoSquidyMod_6.0_GreaselEdition.rar"
+hash: "6248f3be7e7741eea0c160821b391422ad8d64b5"
+fileSize: 2136229
+files:
+- name: "OldWeaponP.u"
+  fileSize: 1650870
+  hash: "117258ecd7e31efb51c5779f52355c46ea7e2c5c"
+- name: "mSquidyMod.u"
+  fileSize: 3341669
+  hash: "7f2fd011db11a8b1be8e8d474e9de3527fc7bd6c"
+otherFiles: 2
+dependencies:
+  mSquidyMod.u:
+  - status: "MISSING"
+    name: "UPak"
+downloads:
+- url: "https://unreal-archive-files-eu.s3.de.io.cloud.ovh.net/Unreal%20Tournament/Mutators/N/6/2/48f3be/NimoSquidyMod_6.0_GreaselEdition.rar"
+  direct: true
+  state: "OK"
+links: {}
+problemLinks: {}
+repack: false
+deleted: false
+mutators:
+- name: "Oldweapon Plus"
+  description: " Uses old weapon effects and sounds"
+- name: "Squidy Launcher"
+  description: " replaces 8ball, Also Ultimate Dispersion Pistol"
+- name: "Corpse Corroder"
+  description: " delays and then applies the built-in corpse corrosion effect"
+weapons: []
+vehicles: []
+hasConfigMenu: false
+hasKeybinds: false

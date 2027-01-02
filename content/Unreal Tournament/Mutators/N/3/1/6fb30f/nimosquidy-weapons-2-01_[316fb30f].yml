@@ -1,0 +1,41 @@
+--- !<MUTATOR>
+contentType: "MUTATOR"
+firstIndex: "2027-01-02 02:01"
+game: "Unreal Tournament"
+name: "NimoSquidy Weapons 2 01"
+author: "Unknown"
+description: "None"
+releaseDate: "2026-05"
+attachments: []
+originalFilename: "NimoSquidy_Weapons_2.01.rar"
+hash: "316fb30f1ec27fc3e1c35400486749724c212b67"
+fileSize: 1359838
+files:
+- name: "OldWeaponP.u"
+  fileSize: 1650870
+  hash: "117258ecd7e31efb51c5779f52355c46ea7e2c5c"
+- name: "mSquidyMod.u"
+  fileSize: 701090
+  hash: "1259cef1aae761b97324df34c6691ad2402ed5f8"
+otherFiles: 2
+dependencies:
+  mSquidyMod.u:
+  - status: "MISSING"
+    name: "UPak"
+downloads:
+- url: "https://unreal-archive-files-eu.s3.de.io.cloud.ovh.net/Unreal%20Tournament/Mutators/N/3/1/6fb30f/NimoSquidy_Weapons_2.01.rar"
+  direct: true
+  state: "OK"
+links: {}
+problemLinks: {}
+repack: false
+deleted: false
+mutators:
+- name: "Oldweapon Plus"
+  description: " Uses old weapon effects and sounds"
+- name: "Squidy Launcher"
+  description: " replaces 8ball, Also Ultimate Dispersion Pistol"
+weapons: []
+vehicles: []
+hasConfigMenu: false
+hasKeybinds: false

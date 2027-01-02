@@ -1,0 +1,43 @@
+--- !<MUTATOR>
+contentType: "MUTATOR"
+firstIndex: "2027-01-02 02:01"
+game: "Unreal Tournament"
+name: "NimoSquidyMod 5 4 UnrealGold"
+author: "Unknown"
+description: "None"
+releaseDate: "2026-06"
+attachments: []
+originalFilename: "NimoSquidyMod_5.4_UnrealGold.rar"
+hash: "72549484b285de1348e57a4c3e27c65e3e9a8ba2"
+fileSize: 1705686
+files:
+- name: "OldWeaponP.u"
+  fileSize: 1650870
+  hash: "117258ecd7e31efb51c5779f52355c46ea7e2c5c"
+- name: "mSquidyMod.u"
+  fileSize: 2117438
+  hash: "cfbee6e1a9a614b8426ba144908a8ab12d479679"
+otherFiles: 2
+dependencies:
+  mSquidyMod.u:
+  - status: "MISSING"
+    name: "UPak"
+downloads:
+- url: "https://unreal-archive-files-eu.s3.de.io.cloud.ovh.net/Unreal%20Tournament/Mutators/N/7/2/549484/NimoSquidyMod_5.4_UnrealGold.rar"
+  direct: true
+  state: "OK"
+links: {}
+problemLinks: {}
+repack: false
+deleted: false
+mutators:
+- name: "Oldweapon Plus"
+  description: " Uses old weapon effects and sounds"
+- name: "Squidy Launcher"
+  description: " replaces 8ball, Also Ultimate Dispersion Pistol"
+- name: "Corpse Corroder"
+  description: " delays and then applies the built-in corpse corrosion effect"
+weapons: []
+vehicles: []
+hasConfigMenu: false
+hasKeybinds: false
